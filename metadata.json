@@ -1,0 +1,6 @@
+{
+  "name": "Smart Daily Planner & UPSC Scheduler",
+  "description": "Premium daily routine planner & smart auto-scheduler with UPSC study tracking, college schedule integration, and conflict-free day planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
